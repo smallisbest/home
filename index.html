@@ -46,6 +46,7 @@
   <a onclick="show(4)" id="tab4">GitViewTool</a>
   <a onclick="show(5)" id="tab5">markdown</a>
   <a onclick="show(6)" id="tab6">wne</a>
+  <a onclick="show(7)" id="tab7">MyVoice</a>
 </nav>
 
 <div class="page active" id="page1">
@@ -76,10 +77,15 @@
   <div class="embed-bar"><a href="wne/" target="_blank">wne ↗ open in new tab</a></div>
   <iframe data-src="wne/" title="wne"></iframe>
 </div>
+<div class="page" id="page7">
+  <h1>MyVoice</h1>
+  <p>Face-to-face interpreter for iPhone.</p>
+  <a class="btn" href="myvoice/" target="_blank">MyVoice gogo →</a>
+</div>
 
 <script>
 function show(n) {
-  [1,2,3,4,5,6].forEach(i => {
+  [1,2,3,4,5,6,7].forEach(i => {
     document.getElementById('page'+i).classList.toggle('active', i===n);
     document.getElementById('tab'+i).classList.toggle('active', i===n);
   });
