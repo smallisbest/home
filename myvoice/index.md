@@ -1,5 +1,7 @@
 # MyVoice 지원 / Support
 
+**[App Store에서 받기 / Download on the App Store](https://apps.apple.com/app/id6842353922)**
+
 [한국어](#ko) · [English](#en)
 
 ---
@@ -7,6 +9,9 @@
 <a id="ko"></a>
 
 ## 한국어
+
+### 다운로드
+[App Store에서 MyVoice 받기](https://apps.apple.com/app/id6842353922) (무료, iPhone, iOS 26 이상)
 
 ### 사용 방법
 1. 아래쪽(나)을 누르고 내 언어로 말합니다.
@@ -40,6 +45,9 @@ iPhone의 설정 > 개인정보 보호 및 보안 > 마이크에서 MyVoice를 �
 <a id="en"></a>
 
 ## English
+
+### Download
+[Get MyVoice on the App Store](https://apps.apple.com/app/id6842353922) (free, iPhone, iOS 26 or later)
 
 ### How to use
 1. Tap the bottom half (you) and speak in your language.
