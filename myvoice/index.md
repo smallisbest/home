@@ -20,6 +20,9 @@
 
 설정(톱니바퀴)에서 언어, 녹음 방식(누를 때마다 시작/종료, 누르고 있는 동안만), 상대방 화면 뒤집기를 바꿀 수 있습니다.
 
+### 상대 언어 발음 보기
+내 말이 일본어나 중국어로 나갈 때, 어떻게 소리 나는지 내 쪽 화면에 한글로 보여 줍니다. 예를 들어 "미안해요"가 "すみません"으로 나가면 "🔊 스미마센"이 함께 보입니다. 메인 화면의 발음 버튼(뒤집기 버튼 옆)이나 설정의 "상대 언어 발음 보기"로 켜고 끕니다. 내 언어가 영어이면 일본어, 중국어, 한국어, 러시아어, 우크라이나어를 알파벳으로 보여 줍니다.
+
 ### 자주 묻는 질문
 
 **"준비 중"에서 넘어가지 않아요.**
@@ -55,6 +58,9 @@ iPhone의 설정 > 개인정보 보호 및 보안 > 마이크에서 MyVoice를 �
 3. The other person taps the top half and speaks. The translation appears on the bottom half in your language.
 
 In settings (the gear), you can change the languages, how recording works (tap to start and stop, or only while holding), and flip the other person's half.
+
+### Show pronunciation
+When your words go out in Japanese, Chinese, Korean, Russian or Ukrainian, your half shows how they sound, in the Latin alphabet. For example, "Thank you" goes out as "감사합니다" and your half shows "🔊 gamsahamnida". Turn it on or off with the pronunciation button on the main screen (next to the flip button) or with Show Pronunciation in settings. Korean speakers see Japanese and Chinese in Hangul.
 
 ### FAQ
 
