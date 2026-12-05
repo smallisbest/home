@@ -11,7 +11,7 @@
 ## 한국어
 
 ### 다운로드
-[App Store에서 MyVoice 받기](https://apps.apple.com/app/id6842353922) (무료, iPhone, iOS 26 이상)
+[App Store에서 MyVoice 받기](https://apps.apple.com/app/id6842353922) (무료, iPhone, iOS 18 이상)
 
 ### 사용 방법
 1. 아래쪽(나)을 누르고 내 언어로 말합니다.
@@ -30,6 +30,9 @@
 
 **마이크가 동작하지 않아요.**
 iPhone의 설정 > 개인정보 보호 및 보안 > 마이크에서 MyVoice를 켜 주세요.
+
+**iOS 18~25에서 음성 인식이 안 돼요.**
+iOS 18~25에서는 iOS의 받아쓰기 음성 인식을 기기 안에서 사용합니다. iPhone의 설정 > 개인정보 보호 및 보안 > 음성 인식에서 MyVoice를 켜 주세요. "음성 인식 모델이 없다"는 안내가 나오면 설정 > 일반 > 키보드에서 그 언어의 키보드를 추가하고 받아쓰기를 켠 뒤, 모델을 내려받을 때까지 잠시 기다렸다가 다시 시도해 주세요.
 
 **원하는 언어가 목록에 없어요.**
 설정 > 언어 팩에서 언어를 켜면 목록에 추가됩니다. "이 기기에서 지원되지 않음"에 있는 언어는 이 기기와 iOS 버전에서 음성 인식이나 번역을 제공하지 않는 언어입니다.
@@ -50,7 +53,7 @@ iPhone의 설정 > 개인정보 보호 및 보안 > 마이크에서 MyVoice를 �
 ## English
 
 ### Download
-[Get MyVoice on the App Store](https://apps.apple.com/app/id6842353922) (free, iPhone, iOS 26 or later)
+[Get MyVoice on the App Store](https://apps.apple.com/app/id6842353922) (free, iPhone, iOS 18 or later)
 
 ### How to use
 1. Tap the bottom half (you) and speak in your language.
@@ -69,6 +72,9 @@ On first use, MyVoice downloads speech models and translation language packs. Ma
 
 **The microphone doesn't work.**
 Turn on MyVoice in the iPhone's Settings > Privacy & Security > Microphone.
+
+**Speech recognition doesn't work on iOS 18 to 25.**
+On iOS 18 to 25, MyVoice uses iOS's on-device dictation speech recognition. Turn on MyVoice in the iPhone's Settings > Privacy & Security > Speech Recognition. If MyVoice says the speech model is missing, add a keyboard for that language in Settings > General > Keyboard and turn on Dictation, wait a moment for the model to download, then try again.
 
 **My language isn't in the list.**
 Turn it on in Settings > Language Packs to add it. Languages under "Not Available on This Device" have no speech recognition or translation on this device and iOS version.
