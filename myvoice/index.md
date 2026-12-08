@@ -13,7 +13,7 @@
 한국어 이름은 **한결통역**입니다. 기기 언어가 한국어이면 홈 화면에도 "한결통역"으로 보입니다.
 
 ### 다운로드
-[App Store에서 한결통역 받기](https://apps.apple.com/app/id6842353922) (무료, iPhone, iOS 18 이상)
+[App Store에서 한결통역 받기](https://apps.apple.com/app/id6842353922) (무료, iPhone, iOS 18 이상에서 동작, iOS 26 이상 권장)
 
 ### 사용 방법
 1. 아래쪽(나)을 누르고 내 언어로 말합니다.
@@ -55,7 +55,7 @@ iOS 18~25에서는 iOS의 받아쓰기 음성 인식을 기기 안에서 사용�
 ## English
 
 ### Download
-[Get MyVoice on the App Store](https://apps.apple.com/app/id6842353922) (free, iPhone, iOS 18 or later)
+[Get MyVoice on the App Store](https://apps.apple.com/app/id6842353922) (free, iPhone, works on iOS 18 or later, iOS 26 or later recommended)
 
 ### How to use
 1. Tap the bottom half (you) and speak in your language.
@@ -97,7 +97,7 @@ No. Speech recognition and translation run on your device, and conversations are
 ## 日本語
 
 ### ダウンロード
-[App StoreでMyVoiceをダウンロード](https://apps.apple.com/app/id6842353922)（無料、iPhone、iOS 18以降）
+[App StoreでMyVoiceをダウンロード](https://apps.apple.com/app/id6842353922)（無料、iPhone、iOS 18以降で動作、iOS 26以降を推奨）
 
 ### 使い方
 1. 下半分（自分）をタップして、自分の言語で話します。
