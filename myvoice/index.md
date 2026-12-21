@@ -16,6 +16,8 @@
 [App Store에서 한결통역 받기](https://apps.apple.com/app/id6842353922) (무료, iPhone, iOS 18 이상에서 동작, iOS 26 이상 권장)
 
 ### 사용 방법
+[사용법 영상 보기 (YouTube, 1분 16초)](https://youtu.be/Z9vyFyGaGsk)
+
 1. 아래쪽(나)을 누르고 내 언어로 말합니다.
 2. 말을 마치면 다시 누릅니다. 위쪽에 상대방 언어로 번역되어 표시되고 소리로 읽어 줍니다.
 3. 상대방은 위쪽을 누르고 말합니다. 아래쪽에 내 언어로 번역됩니다.
@@ -58,6 +60,8 @@ iOS 18~25에서는 iOS의 받아쓰기 음성 인식을 기기 안에서 사용�
 [Get MyVoice on the App Store](https://apps.apple.com/app/id6842353922) (free, iPhone, works on iOS 18 or later, iOS 26 or later recommended)
 
 ### How to use
+[Watch the guide video (YouTube, 1:16)](https://youtu.be/mf0IlqyCBYE)
+
 1. Tap the bottom half (you) and speak in your language.
 2. Tap again when you're done. The translation appears on the top half in the other person's language and is read aloud.
 3. The other person taps the top half and speaks. The translation appears on the bottom half in your language.
@@ -100,6 +104,8 @@ No. Speech recognition and translation run on your device, and conversations are
 [App StoreでMyVoiceをダウンロード](https://apps.apple.com/app/id6842353922)（無料、iPhone、iOS 18以降で動作、iOS 26以降を推奨）
 
 ### 使い方
+[使い方の動画を見る（YouTube、1分16秒）](https://youtu.be/-el8IFtRyyA)
+
 1. 下半分（自分）をタップして、自分の言語で話します。
 2. 話し終わったら、もう一度タップします。上半分に相手の言語で表示され、読み上げられます。
 3. 相手は上半分をタップして話します。下半分に自分の言語で表示されます。
